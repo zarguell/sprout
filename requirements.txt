@@ -19,7 +19,7 @@ PyJWT==2.15.1
 python-dotenv==1.2.4
 python-multipart==0.0.34
 PyYAML==6.0.4
-SQLAlchemy==2.1.9
+SQLAlchemy==2.1.10
 starlette==1.10.0
 typing-inspection==0.4.5
 typing_extensions==4.16.0
